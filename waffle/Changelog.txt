@@ -1,6 +1,13 @@
 ROM:
-• Show udfps dimming for more doze states
+• Selectively enable more blurred surfaces
+• Launcher: Implement a staggered workspace reveal animation when unlocking
+• Bring in and improve more lockscreen/AOD clocks as part of a clock plugin
+• Add an ability to change the volume steps of Ring and Notification
+• Correctly reflect new volume steps in panel and settings
+• Fix a system crash when changing volume steps
+• Fix incorrect volume level after changing steps
 
 Device:
-• Increase AOD brightness on both levels
-• Kernel: Fix panic with usb gadgets
+• Fingerprint: make enrollment more robust with the same retry fix we use on authentication
+• Kernel: many changes for significantly improved power efficiency and performance
+• Improve AOD brightness levels

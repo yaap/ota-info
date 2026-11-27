@@ -1,17 +1,17 @@
 {
   "response": [
     {
-      "datetime": 1794837884,
-      "filename": "YAAP-17-Vanilla-waffle-20261116.zip",
-      "url": "https://downloads.yaaprom.org/waffle/vanilla/YAAP-17-Vanilla-waffle-20261116.zip",
-      "sha256url": "https://downloads.yaaprom.org/waffle/vanilla/YAAP-17-Vanilla-waffle-20261116.zip.sha256sum",
+      "datetime": 1795794444,
+      "filename": "YAAP-17-Vanilla-waffle-20261127.zip",
+      "url": "https://downloads.yaaprom.org/waffle/vanilla/YAAP-17-Vanilla-waffle-20261127.zip",
+      "sha256url": "https://downloads.yaaprom.org/waffle/vanilla/YAAP-17-Vanilla-waffle-20261127.zip.sha256sum",
       "payload": [
         {
           "offset": 4721,
-          "FILE_HASH": "WA0YYVo5H8JX/98KrpD+vZK6ZhSuZ0t1lUTSLY8W+Wc=",
-          "FILE_SIZE": "3446728623",
-          "METADATA_HASH": "78rYv3vInfOGUIZEXRVmpqH2SSefEAW3z6RQivwLZt8=",
-          "METADATA_SIZE": "172210"
+          "FILE_HASH": "kk6lTJJGV2SUnKhQJUX6454HO208JZXw45umDdmQmUE=",
+          "FILE_SIZE": "3464886798",
+          "METADATA_HASH": "+UAs/B0zq37eW0+ORNu96vLxcpfVE0PNFo0pvV1IDR4=",
+          "METADATA_SIZE": "173293"
         }
       ]
     }
