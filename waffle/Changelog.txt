@@ -1,13 +1,10 @@
 ROM:
-• Selectively enable more blurred surfaces
-• Launcher: Implement a staggered workspace reveal animation when unlocking
-• Bring in and improve more lockscreen/AOD clocks as part of a clock plugin
-• Add an ability to change the volume steps of Ring and Notification
-• Correctly reflect new volume steps in panel and settings
-• Fix a system crash when changing volume steps
-• Fix incorrect volume level after changing steps
+• Revert new blur flags
 
 Device:
-• Fingerprint: make enrollment more robust with the same retry fix we use on authentication
-• Kernel: many changes for significantly improved power efficiency and performance
-• Improve AOD brightness levels
+• Fingerprint: Fix multi-fp enroll in one session, implement TA error recovery
+• Fingerprint: fix apps like Microsoft Authenticator
+  - If an app exists where biometric scan fails for you, it will require deleting old enroll and re enrolling for populating the challenge response it requires.
+• Fix passthrough charging
+• Improve interactivity and efficiency
+• Kernel: merge upstreams
