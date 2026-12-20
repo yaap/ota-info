@@ -1,8 +1,10 @@
 {
   "response": [
     {
-      "datetime": 1776590671,
-      "filename": "YAAP-16-Vanilla-raphael-20260419.zip"
+      "datetime": 1797770929,
+      "filename": "YAAP-17-Vanilla-raphael-20261220.zip",
+      "url": "https://downloads.yaaprom.org/raphael/vanilla/YAAP-17-Vanilla-raphael-20261220.zip",
+      "sha256url": "https://downloads.yaaprom.org/raphael/vanilla/YAAP-17-Vanilla-raphael-20261220.zip.sha256sum"
     }
   ]
 }
