@@ -1,8 +1,10 @@
 {
   "response": [
     {
-      "datetime": 1776587669,
-      "filename": "YAAP-16-Banshee-raphael-20260419.zip"
+      "datetime": 1797772051,
+      "filename": "YAAP-17-Calypso-raphael-20261220.zip",
+      "url": "https://downloads.yaaprom.org/raphael/YAAP-17-Calypso-raphael-20261220.zip",
+      "sha256url": "https://downloads.yaaprom.org/raphael/YAAP-17-Calypso-raphael-20261220.zip.sha256sum"
     }
   ]
 }
