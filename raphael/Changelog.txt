@@ -1,7 +1,6 @@
-ROM:
-• Initial A17 release for Raphael
-
 Device:
-* Complete device tree overhaul from camera to thermals
-* Migrated to 6.12 kernel
-* Optimized for modern android kernel
+* Tunned Speakers to matched to stock's measured output
+* Added Hifi wired audio mode
+* Added Game audio mode
+* Improved fast charging
+* Improved performance
