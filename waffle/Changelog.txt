@@ -1,10 +1,11 @@
 ROM:
-• Revert new blur flags
+• UltraHDR: do not blow highlights beyond display brightness headroom (fixes blown out highlights in stills with gainmaps)
 
 Device:
-• Fingerprint: Fix multi-fp enroll in one session, implement TA error recovery
-• Fingerprint: fix apps like Microsoft Authenticator
-  - If an app exists where biometric scan fails for you, it will require deleting old enroll and re enrolling for populating the challenge response it requires.
-• Fix passthrough charging
-• Improve interactivity and efficiency
-• Kernel: merge upstreams
+• Fingerprint: many performance and robustness improvements
+• Camera: patches to allow OIS statistics on all sensors (based on Syleront work)
+• Camera: force 1x full res mode to quad non-remosaiced output, to allow a worthwhile 1x full res result
+  - Only affects full res on camera2 applications. Must use a software which has RGGB remosaic support
+• Camera: Support full resolution on selfie lens (32.3mp) 
+• Kernel: merge 6.1.195
+• Misc performance improvements
